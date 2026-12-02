@@ -16,11 +16,9 @@
 ## 👨‍💻 Sobre mim
 
 - 🎓 Estudante de **Programação WEB Avançada** na **UVV** (Universidade de Vila Velha)
-- 🐧 Linux no dia a dia (**Fedora**) e foco em carreira **DevOps**
+- 🐧 Linux no dia a dia (**Fedora**)/(**Arch) e foco em carreira **DevOps**
 - 🎖️ Certificado **Red Hat RH124** (System Administration I) e curso **RH134** (System Administration II) concluído
-- 🌐 Cursando **Cisco Network Fundamentals**
 - 👨‍🏫 Ex-professor de informática: do hardware ao básico do computador até **POO**
-- 🛒 Trabalho com e-commerce: ERP, marketplace e precificação
 - 🇺🇸 Base sólida em inglês
 
 ---
@@ -32,6 +30,7 @@
 ![Python](https://img.shields.io/badge/Python-2a1d15?style=for-the-badge&logo=python&logoColor=d4a64a)
 ![Django](https://img.shields.io/badge/Django-2a1d15?style=for-the-badge&logo=django&logoColor=d4a64a)
 ![Flask](https://img.shields.io/badge/Flask-2a1d15?style=for-the-badge&logo=flask&logoColor=d4a64a)
+
 ![Rust](https://img.shields.io/badge/Rust-2a1d15?style=for-the-badge&logo=rust&logoColor=d4a64a)
 ![JavaScript](https://img.shields.io/badge/JavaScript-2a1d15?style=for-the-badge&logo=javascript&logoColor=d4a64a)
 ![HTML5](https://img.shields.io/badge/HTML5-2a1d15?style=for-the-badge&logo=html5&logoColor=d4a64a)
@@ -40,9 +39,9 @@
 ![Linux](https://img.shields.io/badge/Linux-2a1d15?style=for-the-badge&logo=linux&logoColor=d4a64a)
 ![Fedora](https://img.shields.io/badge/Fedora-2a1d15?style=for-the-badge&logo=fedora&logoColor=d4a64a)
 ![Red Hat](https://img.shields.io/badge/Red_Hat-2a1d15?style=for-the-badge&logo=redhat&logoColor=d4a64a)
+
 ![Git](https://img.shields.io/badge/Git-2a1d15?style=for-the-badge&logo=git&logoColor=d4a64a)
 ![GitHub](https://img.shields.io/badge/GitHub-2a1d15?style=for-the-badge&logo=github&logoColor=d4a64a)
-![Cisco](https://img.shields.io/badge/Cisco-2a1d15?style=for-the-badge&logo=cisco&logoColor=d4a64a)
 
 </div>
 
@@ -53,18 +52,7 @@
 | Projeto | Descrição | Stack |
 |---------|-----------|-------|
 | 🎧 **Helpdesk** | Sistema de chamados com setores, chat e notificações | Django |
-| ⚔️ **PoE2 Hub** | App para ajudar a jogar Path of Exile 2 (Craft, Build e mais) | Rust |
-
-> 💡 Troque pelos links dos repositórios: `[Helpdesk](https://github.com/SEU_USUARIO/NOME_DO_REPO)`
-
----
-
-## 🎯 Objetivos
-
-- [x] Concluir Red Hat RH124 e RH134
-- [ ] Passar no exame **EX200 (RHCSA)**
-- [ ] Concluir o curso de Cisco Network Fundamentals
-- [ ] Entrar na área **DevOps**
+| ⚔️ **Arbiter Helper** | App para ajudar a jogar Path of Exile 2 (Craft, Build e mais) | Rust |
 
 ---
 
